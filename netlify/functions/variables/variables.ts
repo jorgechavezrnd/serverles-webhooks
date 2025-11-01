@@ -7,6 +7,8 @@ export default async (req: Request, context: Context) => {
     throw new Error('Missing MY_IMPORTANT_VARIABLE');
   }
 
+  console.log('Hola Mundo desde los logs');
+
   return new Response(JSON.stringify({ myImportantVariable }), {
     status: 200,
     headers: { 'Content-Type': 'application/json' },
